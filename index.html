@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluación Bulldozer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <div class="container">
+        <h1>Evaluación Fundamentos Bulldozer 🚜</h1>
+        <p>Complete todas las secciones y presione <strong>Enviar evaluación</strong>.</p>
+        <hr>
+
+        <!--DATOS-->
+        <h2>Datos del Alumno</h2>
+        <label>Nombre Trabajador: <input type="text" id="trabajador"></label>
+        <label>Nombre instructor: <input type="text" id="instructor"></label>
+        <label>Fecha: <input type="date" id="fecha"></label>
+        <hr>
+
+        <form id="evalForm">
+            <!-- SECCIÓN 1 - MÚLTIPLE CHOICE (con radios) -->
+            <div class="seccion">
+                <h2>Sección 1 — Selección múltiple</h2>
+                <div class="preg">
+                    1)  
+                    A <input type="radio" name="s1_1" value="A">
+                    B <input type="radio" name="s1_1" value="B">
+                    C <input type="radio" name="s1_1" value="C">
+                    D <input type="radio" name="s1_1" value="D">
+                </div>
+
+                <div class="preg">
+                    2)  
+                    A <input type="radio" name="s1_2" value="A">
+                    B <input type="radio" name="s1_2" value="B">
+                    C <input type="radio" name="s1_2" value="C">
+                    D <input type="radio" name="s1_2" value="D">
+                </div>
+
+                <div class="preg">
+                    3)  
+                    A <input type="radio" name="s1_3" value="A">
+                    B <input type="radio" name="s1_3" value="B">
+                    C <input type="radio" name="s1_3" value="C">
+                    D <input type="radio" name="s1_3" value="D">
+                </div>
+
+                <div class="preg">
+                    4)  
+                    A <input type="radio" name="s1_4" value="A">
+                    B <input type="radio" name="s1_4" value="B">
+                    C <input type="radio" name="s1_4" value="C">
+                    D <input type="radio" name="s1_4" value="D">
+                </div>
+
+                <div class="preg">
+                    5)  
+                    A <input type="radio" name="s1_5" value="A">
+                    B <input type="radio" name="s1_5" value="B">
+                    C <input type="radio" name="s1_5" value="C">
+                    D <input type="radio" name="s1_5" value="D">
+                </div>
+            </div>
+
+            <!-- SECCIÓN 2 - VERDADERO/FALSO -->
+            <div class="seccion">
+                <h2>Sección 2 — Verdadero / Falso</h2>
+                <div id="seccion2"></div>
+            </div>
+
+            <!-- SECCIÓN 3 - IDENTIFICACIÓN 1-7 -->
+            <div class="seccion">
+                <h2>Sección 3 — Identificación de partes (1–7)</h2>
+                <div id="seccion3"></div>
+            </div>
+
+            <!-- SECCIÓN 4 - IDENTIFICACIÓN VISUAL -->
+            <div class="seccion">
+                <h2>Sección 4 — Identificación visual (1–8)</h2>
+                <div id="seccion4"></div>
+            </div>
+
+            <div class="botones">
+                <button type="button" id="enviarBtn">Enviar Evaluación</button>
+                <button type="button" id="calcularBtn">Calcular Porcentaje</button>
+            </div>
+
+            <div id="resultado"></div>
+        </form>
+    </div>
+
+    <script src="app.js"></script>
+    <!-- Solo registrar el Service Worker en producción -->
+    <!-- <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('SW.js');
+        }
+    </script> -->
+</body>
+</html>
